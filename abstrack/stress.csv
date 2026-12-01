@@ -1,0 +1,15 @@
+scenario,mode,eligible,errors
+burst_101_0.08,exact,2230,79.0
+burst_101_0.08,gate,2230,80.0
+burst_211_0.08,exact,2230,71.0
+burst_211_0.08,gate,2230,72.0
+clean,exact,1926,56.0
+clean,gate,1926,56.0
+iid_23_0.10,exact,2945,67.0
+iid_23_0.10,gate,2945,69.0
+iid_23_0.25,exact,3943,96.0
+iid_23_0.25,gate,3943,99.0
+iid_47_0.10,exact,2865,85.0
+iid_47_0.10,gate,2865,86.0
+iid_47_0.25,exact,3906,100.0
+iid_47_0.25,gate,3906,101.0
